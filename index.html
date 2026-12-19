@@ -2,456 +2,324 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For My Meenal ❤️</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I'm Sorry, My Love ❤️</title>
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-:root {
-  --pink: #ff8fab;
-  --rose: #ff4d79;
-  --cream: #fff0f4;
-}
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffc3a0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 25px 14px;
+      overflow-x: hidden;
+    }
 
-* { box-sizing: border-box; }
+    .container {
+      background: rgba(255, 255, 255, 0.94);
+      width: 100%;
+      max-width: 650px;
+      padding: 30px 24px;
+      border-radius: 25px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(120, 20, 60, 0.22);
+      animation: appear 1s ease;
+      position: relative;
+      z-index: 1;
+    }
 
-body {
-  margin: 0;
-  min-height: 100vh;
-  overflow-x: hidden;
-  font-family: 'Poppins', sans-serif;
-  color: white;
-  background:
-    radial-gradient(ellipse at top, #762044 0%, transparent 55%),
-    linear-gradient(145deg, #200817, #480e2d 55%, #170714);
-}
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  opacity: .3;
-  background-image: radial-gradient(white 1px, transparent 1px);
-  background-size: 45px 45px;
-}
+    h1 {
+      color: #e63965;
+      font-size: clamp(28px, 6vw, 38px);
+      margin-bottom: 12px;
+    }
 
-.hearts {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 0;
-}
+    .subtitle {
+      color: #b03060;
+      margin-bottom: 22px;
+      font-size: 17px;
+    }
 
-.heart {
-  position: absolute;
-  bottom: -50px;
-  color: #ff8fab;
-  opacity: 0;
-  animation: floatUp linear infinite;
-  filter: drop-shadow(0 0 8px #ff4d79);
-}
+    .heart {
+      font-size: 48px;
+      margin-bottom: 12px;
+      animation: heartbeat 1.2s infinite;
+    }
 
-@keyframes floatUp {
-  0% { transform: translateY(0) rotate(0deg) scale(.7); opacity: 0; }
-  15% { opacity: .65; }
-  85% { opacity: .45; }
-  100% { transform: translateY(-115vh) rotate(35deg) scale(1.3); opacity: 0; }
-}
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.18); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.12); }
+    }
 
-main {
-  position: relative;
-  z-index: 1;
-  width: min(92%, 680px);
-  margin: auto;
-  padding: 48px 0 55px;
-  text-align: center;
-}
+    .intro {
+      color: #c2185b;
+      font-size: 19px;
+      font-weight: bold;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
 
-.eyebrow {
-  color: #ffc1d1;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  font-size: 11px;
-  margin-bottom: 10px;
-}
+    .mistakes {
+      text-align: left;
+      margin: 20px 0;
+    }
 
-h1 {
-  font-family: 'Dancing Script', cursive;
-  font-size: clamp(42px, 10vw, 68px);
-  line-height: 1.1;
-  color: #ffd4df;
-  text-shadow: 0 0 24px #ff4d7966;
-  margin: 12px 0;
-}
+    .mistake {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #fff0f4;
+      border: 1px solid #ffd3df;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+      color: #663344;
+      line-height: 1.6;
+      animation: appear 0.7s ease both;
+    }
 
-.subtitle {
-  font-size: 14px;
-  color: #f5c8d7;
-  font-weight: 300;
-}
+    .number {
+      flex-shrink: 0;
+      background: #ff6688;
+      color: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
 
-.big-heart {
-  font-size: 62px;
-  display: inline-block;
-  margin: 25px 0;
-  animation: heartbeat 1.4s infinite;
-  filter: drop-shadow(0 0 15px #ff4d79);
-}
+    .closing {
+      background: #fff0f5;
+      border-radius: 16px;
+      padding: 20px 15px;
+      color: #c2185b;
+      font-size: 17px;
+      line-height: 1.8;
+      margin: 22px 0;
+    }
 
-@keyframes heartbeat {
-  0%, 100% { transform: scale(1); }
-  14% { transform: scale(1.16); }
-  28% { transform: scale(1); }
-  42% { transform: scale(1.12); }
-}
+    .original-message {
+      color: #654052;
+      line-height: 1.9;
+      font-size: 16px;
+      text-align: left;
+      padding: 18px 5px;
+    }
 
-.envelope-wrap {
-  margin: 5px auto 24px;
-  perspective: 800px;
-}
+    .original-message p {
+      margin-bottom: 16px;
+    }
 
-.envelope {
-  position: relative;
-  width: 210px;
-  height: 142px;
-  margin: auto;
-  cursor: pointer;
-  background: #ff9bb7;
-  border-radius: 7px;
-  box-shadow: 0 0 35px #ff4d7950;
-  transition: transform .4s;
-}
+    button {
+      background: linear-gradient(135deg, #ff4f81, #e91e63);
+      color: white;
+      border: none;
+      padding: 14px 25px;
+      border-radius: 30px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(233, 30, 99, 0.25);
+      margin-top: 10px;
+      transition: transform 0.2s;
+    }
 
-.envelope:hover { transform: translateY(-6px); }
+    button:hover {
+      transform: scale(1.05);
+    }
 
-.envelope::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: #ffbfd0;
-  clip-path: polygon(0 0, 50% 55%, 100% 0);
-  transform-origin: top;
-  transition: transform .7s;
-  z-index: 3;
-}
+    #finalMessage {
+      display: none;
+      color: #d81b60;
+      font-size: 21px;
+      line-height: 1.8;
+      margin-top: 22px;
+      animation: appear 0.8s ease;
+    }
 
-.envelope::after {
-  content: "❤️";
-  position: absolute;
-  top: 48px;
-  left: calc(50% - 17px);
-  font-size: 30px;
-  z-index: 4;
-  transition: opacity .3s;
-}
+    .floating-heart {
+      position: fixed;
+      bottom: -40px;
+      pointer-events: none;
+      animation: floatUp linear forwards;
+      z-index: 0;
+    }
 
-.envelope.open::before {
-  transform: rotateX(180deg);
-  z-index: 0;
-}
+    @keyframes floatUp {
+      to {
+        transform: translateY(-110vh) rotate(25deg);
+        opacity: 0;
+      }
+    }
 
-.envelope.open::after { opacity: 0; }
+    .signature {
+      color: #e63965;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
 
-.env-bottom {
-  position: absolute;
-  inset: 0;
-  background: #ff7e9f;
-  clip-path: polygon(0 100%, 0 0, 50% 58%, 100% 0, 100% 100%);
-  border-radius: 7px;
-  z-index: 2;
-}
+    @media (max-width: 420px) {
+      .container {
+        padding: 24px 17px;
+      }
 
-.env-letter {
-  position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 8px;
-  height: 112px;
-  border-radius: 5px;
-  background: #fff0f4;
-  transition: transform .7s;
-}
-
-.envelope.open .env-letter {
-  transform: translateY(-72px);
-}
-
-.hint {
-  font-size: 12px;
-  color: #ffc1d1;
-  animation: pulse 1.8s infinite;
-}
-
-@keyframes pulse {
-  50% { opacity: .55; }
-}
-
-button {
-  font-family: inherit;
-  cursor: pointer;
-  border: 0;
-  border-radius: 30px;
-  padding: 13px 24px;
-  font-size: 13px;
-  font-weight: 600;
-  color: #58102e;
-  background: linear-gradient(135deg, #ffd4df, #ff8fab);
-  box-shadow: 0 5px 25px #ff4d7933;
-  transition: transform .25s, box-shadow .25s;
-}
-
-button:hover {
-  transform: translateY(-3px) scale(1.02);
-  box-shadow: 0 8px 30px #ff4d7966;
-}
-
-#letter {
-  display: none;
-  margin-top: 28px;
-  text-align: left;
-  color: #5a2036;
-  background: linear-gradient(145deg, #fff9fb, #ffe7ee);
-  border-radius: 20px;
-  padding: clamp(22px, 5vw, 36px);
-  box-shadow: 0 15px 60px #0004, 0 0 35px #ff8fab22;
-  animation: appear .8s ease both;
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.letter-title {
-  font: 700 35px 'Dancing Script', cursive;
-  color: #d63368;
-  text-align: center;
-  margin: 0 0 20px;
-}
-
-.message {
-  font-size: 14px;
-  line-height: 2;
-  white-space: pre-line;
-}
-
-.promise {
-  text-align: center;
-  padding: 25px 0 10px;
-}
-
-.promise h2 {
-  font: 700 clamp(35px, 9vw, 51px) 'Dancing Script', cursive;
-  color: #df245f;
-  margin: 10px 0;
-  animation: heartbeat 1.4s infinite;
-}
-
-.promise p {
-  font-size: 13px;
-  line-height: 1.9;
-}
-
-.signature {
-  font: 600 27px 'Dancing Script', cursive;
-  text-align: right;
-  color: #c72d5b;
-  margin-top: 25px;
-}
-
-#forgive {
-  display: none;
-  margin-top: 20px;
-  text-align: center;
-}
-
-#forgive p {
-  font-size: 12px;
-  color: #a74465;
-  line-height: 1.8;
-}
-
-footer {
-  color: #d9a2b5;
-  font-size: 10px;
-  margin-top: 35px;
-  letter-spacing: 1px;
-}
-
-.burst {
-  position: fixed;
-  z-index: 10;
-  pointer-events: none;
-  animation: burst 1.8s ease-out forwards;
-}
-
-@keyframes burst {
-  0% { transform: translate(0, 0) scale(.5) rotate(0); opacity: 1; }
-  100% { transform: translate(var(--x), var(--y)) scale(1.5) rotate(40deg); opacity: 0; }
-}
-
-@media (max-width: 420px) {
-  main { padding-top: 35px; }
-  .message { font-size: 13px; }
-  #letter { padding: 22px 19px; }
-}
-</style>
+      .mistake {
+        padding: 12px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-<div class="hearts" id="hearts"></div>
 
-<main>
-  <div class="eyebrow">A little letter from my heart</div>
-  <h1>For My Meenal</h1>
-  <div class="subtitle">The girl who means the world to me 🥹</div>
+  <main class="container">
+    <div class="heart">❤️</div>
 
-  <div class="big-heart">❤️</div>
+    <h1>I'm Sorry, My Love 🥺</h1>
+    <p class="subtitle">Please read this with your heart, meri jaan 💗</p>
 
-  <div class="envelope-wrap">
-    <div class="envelope" id="envelope" role="button"
-         tabindex="0" aria-label="Open your love letter">
-      <div class="env-letter"></div>
-      <div class="env-bottom"></div>
+    <div class="intro">
+      I am sorry my love. I committed some mistakes which I shouldn't.
+      Let me give you a countdown. 🥺❤️
     </div>
-  </div>
 
-  <p class="hint" id="hint">♡ Tap the envelope, meri jaan ♡</p>
+    <section class="mistakes">
 
-  <button id="openBtn" onclick="openLetter()">
-    Open My Heart 💌
-  </button>
+      <div class="mistake">
+        <span class="number">1</span>
+        <span>I lied to you about everyone knowing you.</span>
+      </div>
 
-  <section id="letter">
-    <h2 class="letter-title">I'm Sorry, My Love 🥺❤️</h2>
+      <div class="mistake">
+        <span class="number">2</span>
+        <span>I went to watch a movie with Lakshay and Mayank while you wanted to talk to me.</span>
+      </div>
 
-    <div class="message">I am sorry my love. ❤️
+      <div class="mistake">
+        <span class="number">3</span>
+        <span>Remember the night before the maths exam? You wanted to talk to me, but I was going off again and again.</span>
+      </div>
 
-I know I made a mistake last night.
-I remembered what I said, still ignored it
-and went to play with my friends.
-I didn't care enough about how you would feel
-and about your feelings.
+      <div class="mistake">
+        <span class="number">4</span>
+        <span>I kept sleeping when you had your exam and didn't even wish you good luck.</span>
+      </div>
 
-And baby, you didn't deserve that.
-Your feelings matter to me so much,
-and I am truly sorry for hurting you. 🥺
+      <div class="mistake">
+        <span class="number">5</span>
+        <span>On the very next day, I again started playing while you were waiting for me for almost an hour.</span>
+      </div>
 
-I promise it won't happen again.
-Mai apni boli baatein kabhi ni bhulunga.
-I promise that I will remember my words
-and take your feelings seriously.
+      <div class="mistake">
+        <span class="number">6</span>
+        <span>I started playing while telling you to study.</span>
+      </div>
 
-I don't want my actions to make you feel
-like you're less important to me,
-because you mean so much to me, meri jaan. ❤️
+      <div class="mistake">
+        <span class="number">7</span>
+        <span>I didn't play Roblox with you even though I was the one who said that we would play.</span>
+      </div>
 
-I know that saying sorry is not enough.
-I want to show you through my actions
-that I mean every single word I say.
+      <div class="mistake">
+        <span class="number">8</span>
+        <span>That day, it wasn't even your fault when I was having pain, but even then I spoke rudely to you.</span>
+      </div>
 
-I am really, really sorry, my love.
-You deserve my care, my time
-and the respect your feelings deserve.
+    </section>
 
-I LOVE YOU SO MUCH, MERI MEENAL 🫠❤️</div>
+    <div class="closing">
+      I am sorry for all my mistakes, and they won't ever happen again.
+      I'm sorry, my love. ❤️🥺
+    </div>
 
-    <div class="promise">
-      <div style="font-size:35px">💗</div>
-      <h2>I PROMISE</h2>
+    <div class="original-message">
+
       <p>
-        Not just with words,<br>
-        but with my actions too. 🫶🏻
+        I am sorry my love I know I did a mistake last night.
+        I remembered what I said still ignored and went to play
+        with friends and didn't cared enough of how you will feel
+        and your feelings.
       </p>
-      <button onclick="celebrate()">A Promise From My Heart ❤️</button>
-    </div>
 
-    <div class="signature">
-      Yours Priyanshu 🫠❤️
-    </div>
-
-    <div id="forgive">
       <p>
-        No pressure, meri jaan. ❤️<br>
-        Take your time. I just wanted you to know<br>
-        how truly sorry I am and how much I love you.
+        I am so sorry for that. I promise it won't happen again
+        and mai apni boli baatein kabhi ni todunga.
       </p>
-      <div style="font-size:30px">🧸💌🌷</div>
+
+      <p>
+        You mean so much to me, and I never want you to feel
+        like you aren't important to me. You deserve my time,
+        my care, my attention, and my love. ❤️
+      </p>
+
     </div>
-  </section>
 
-  <footer>MADE WITH LOVE, JUST FOR YOU ❤️</footer>
-</main>
+    <button onclick="showLove()">
+      Open my heart ❤️
+    </button>
 
-<script>
-const heartBox = document.getElementById('hearts');
+    <div id="finalMessage">
+      I'm really sorry, meri jaan. 🥹❤️<br>
+      I love you so much. 💋💗<br>
+      Please forgive me, my love. 🫶🏻
+      <div class="signature">Yours forever ❤️</div>
+    </div>
 
-function makeFloatingHeart() {
-  const heart = document.createElement('span');
-  heart.className = 'heart';
-  heart.textContent = ['♥', '♡', '💗', '💕'][Math.floor(Math.random() * 4)];
-  heart.style.left = Math.random() * 100 + 'vw';
-  heart.style.fontSize = (12 + Math.random() * 20) + 'px';
-  heart.style.animationDuration = (7 + Math.random() * 8) + 's';
-  heart.style.animationDelay = Math.random() * 2 + 's';
-  heartBox.appendChild(heart);
-  setTimeout(() => heart.remove(), 17000);
-}
+  </main>
 
-for (let i = 0; i < 18; i++) {
-  setTimeout(makeFloatingHeart, i * 250);
-}
-setInterval(makeFloatingHeart, 650);
+  <script>
+    function showLove() {
+      document.getElementById("finalMessage").style.display = "block";
 
-let opened = false;
+      for (let i = 0; i < 35; i++) {
+        setTimeout(createHeart, i * 90);
+      }
+    }
 
-function openLetter() {
-  if (opened) {
-    document.getElementById('letter').scrollIntoView({
-      behavior: 'smooth', block: 'start'
-    });
-    return;
-  }
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "floating-heart";
+      heart.textContent = ["❤️", "💗", "💕", "💖", "🥹"][Math.floor(Math.random() * 5)];
 
-  opened = true;
-  document.getElementById('envelope').classList.add('open');
-  document.getElementById('hint').textContent = 'A little piece of my heart for you ❤️';
-  document.getElementById('openBtn').textContent = 'Read My Letter 💗';
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (18 + Math.random() * 22) + "px";
+      heart.style.animationDuration = (3 + Math.random() * 3) + "s";
 
-  const letter = document.getElementById('letter');
-  letter.style.display = 'block';
+      document.body.appendChild(heart);
 
-  setTimeout(() => {
-    letter.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    celebrate();
-  }, 450);
-}
+      setTimeout(() => heart.remove(), 6500);
+    }
+  </script>
 
-document.getElementById('envelope').addEventListener('click', openLetter);
-document.getElementById('envelope').addEventListener('keydown', e => {
-  if (e.key === 'Enter' || e.key === ' ') {
-    e.preventDefault();
-    openLetter();
-  }
-});
-
-function celebrate() {
-  const symbols = ['❤️', '💗', '💕', '💖', '🌸', '✨', '💘'];
-
-  for (let i = 0; i < 45; i++) {
-    const item = document.createElement('span');
-    item.className = 'burst';
-    item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
-    item.style.left = (35 + Math.random() * 30) + 'vw';
-    item.style.top = (35 + Math.random() * 30) + 'vh';
-    item.style.fontSize = (15 + Math.random() * 23) + 'px';
-    item.style.setProperty('--x', (Math.random() * 500 - 250) + 'px');
-    item.style.setProperty('--y', (Math.random() * 500 - 250) + 'px');
-    document.body.appendChild(item);
+</body>
+</html>
+ent.body.appendChild(item);
     setTimeout(() => item.remove(), 1900);
   }
 
